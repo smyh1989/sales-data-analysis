@@ -1,0 +1,40 @@
+
+Supermarket Sales Analysis Report
+=================================
+
+Objective
+---------
+Analyze supermarket sales data to identify top-performing product categories, cities, payment methods, and sales trends.
+
+Tools Used
+----------
+- Python
+- Pandas
+- Matplotlib
+
+Data Cleaning
+-------------
+- Loaded CSV dataset
+- Stripped extra spaces from column names
+- Converted Date column to datetime format
+- Checked for missing values
+
+Analysis Performed
+------------------
+1. Sales by Product Line
+2. Sales by City
+3. Sales by Payment Method
+4. Daily Sales Trend
+
+Key Findings
+------------
+- Top product line: Food and beverages (56144.84)
+- Top city: Naypyitaw (110568.71)
+- Top payment method: Cash (112206.57)
+
+Recommendations
+---------------
+- Focus promotions on the best-performing product line
+- Investigate why lower-performing categories generate less revenue
+- Support the most-used payment methods for better customer experience
+- Review daily sales trends for future planning
