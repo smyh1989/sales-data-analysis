@@ -1,5 +1,12 @@
 # Sales Data Analysis and Business Insights Report
 
+## Sample Visualizations
+
+![Sales by Product](sales_by_product.png)
+![Sales by City](sales_by_city.png)
+![Sales by Payment](sales_by_payment.png)
+![Sales Trend](sales_trend.png)
+
 ## Project Overview
 This project analyzes supermarket sales data using Python, Pandas, and Matplotlib. The goal was to identify top-performing product lines, best-performing cities, preferred payment methods, and overall sales trends.
 
